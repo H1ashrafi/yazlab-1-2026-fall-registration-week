@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+python/
+build/
+.dart_tool/
+*.exe
+*.apk
+*.jks
+*.keystore
+key.properties
+local.properties
+*.jsonl.out

@@ -1,0 +1,109 @@
+{
+  "politika": "FCFS",
+  "isci_sayisi": 2,
+  "kuantum_ms": 20,
+  "baglam_ms": 2,
+  "yaslanma_ms": 50,
+  "roller": {
+    "OGRENCI": {
+      "oncelik": 1,
+      "kota": 2
+    },
+    "ARASTIRMACI": {
+      "oncelik": 2,
+      "kota": 4
+    },
+    "TEKNISYEN": {
+      "oncelik": 3,
+      "kota": 6
+    }
+  },
+  "kaynaklar": [
+    {
+      "id": "ODA-1",
+      "slot_sayisi": 20
+    }
+  ],
+  "kullanicilar": [
+    {
+      "id": "u1",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u2",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u3",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u4",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u5",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u6",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u7",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u8",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u9",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u10",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u11",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u12",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u13",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u14",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u15",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u16",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u17",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u18",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u19",
+      "rol": "OGRENCI"
+    },
+    {
+      "id": "u20",
+      "rol": "OGRENCI"
+    }
+  ]
+}
